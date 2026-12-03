@@ -1,0 +1,3 @@
+PromQL (Prometheus Query Language) es el lenguaje de consulta utilizado para trabajar con las series temporales almacenadas en Prometheus. Permite filtrar métricas mediante etiquetas, realizar agregaciones (promedios, sumas, máximos, mínimos), calcular tasas de cambio, combinar series entre sí y aplicar funciones avanzadas para analizar el comportamiento de los sistemas monitorizados.
+
+Además de usarse directamente en Prometheus, PromQL también se puede ejecutar desde Grafana, ya que Grafana envía las consultas a Prometheus como datasource. Esto permite visualizar los resultados de PromQL en paneles, gráficos, estadísticas, reglas de alerta y en el modo Explore, facilitando la construcción de dashboards interactivos y sistemas de monitoreo completos.
